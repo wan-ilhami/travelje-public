@@ -16,8 +16,8 @@ Flight fares, hotel prices, exchange rates, weather and public holidays come fro
 
 ## Accounts and teams
 
-- Email and password accounts (new accounts confirm their email first) and Google sign-in.
-- Optional two-factor login with an authenticator app.
+- Email and password accounts, passwordless magic links, biometric passkeys (WebAuthn), and Google sign-in.
+- Optional two-factor login (TOTP) with an authenticator app.
 - Workspaces: a personal one for every user, plus company workspaces with roles, custom permissions and an approval step for trips.
 - Every server query is scoped to the caller's workspace, and admin actions are audited.
 

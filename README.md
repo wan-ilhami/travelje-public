@@ -14,13 +14,19 @@ Travelje is a trip planner for independent travellers. Tell it your total budget
 ## What's inside
 
 - **Budget planner**: live flight fares, hotel prices, exchange rates and weather, ranked by what fits your budget. Each trip shows how much you save against a typical agency package.
-- **Day-by-day itinerary**: morning, afternoon, evening and night slots, booking references, tips, a route map and one-click multi-stop Google Maps directions.
-- **Ready-made trips**: curated itineraries you can copy in one click and change.
+- **Day-by-day itinerary**: morning, afternoon, evening and night slots, booking references, tips, a route map, drag-to-reorder, travel times, and one-click multi-stop Google Maps directions.
+- **Collaboration & Group Travel**: real-time presence, comments on activities, shared packing item allocation, deposit tracking, and live location sharing on the map.
+- **Smart Planning**: Ramadan schedule awareness, travel modes (standard, family, accessible, backpacker), weather-based day swapping, jet lag advisor, where-to-stay cluster finder, layover planner, and carbon estimates.
+- **Calendar & Notifications**: live webcal calendar subscription feeds, morning briefings, and leave-now mobile push alerts.
+- **Deals & Alerts**: currency rate threshold alerts (MYR vs foreign currencies), travel fair notifications, monthly deal emails, and daily social deal bots (Telegram & X).
+- **Tools on the Trip**: offline interactive maps, voice journal notes, camera menu OCR translation with non-halal warnings, barcode ingredient halal scanner, taxi fare benchmarks, and group settle-up with DuitNow QR.
+- **Road Trips**: Malaysia and Thailand driving routes, tolls, fuel cost, R&R rest stops, and festive balik kampung planner.
+- **Security & Modern Auth**: Passkey (WebAuthn / biometric) and email magic link sign-in, with two-factor authentication (TOTP).
+- **Ready-made trips**: curated blueprints you can copy in one click and change.
 - **Before you go**: plugs, voltage, transit passes, visa and arrival cards, cash vs card, emergency numbers and a readiness checklist.
 - **Budget and expenses**: planned vs spent, multi-currency, split costs between travellers.
 - **Works on a phone, offline**: trips are kept on the device and sync to your account when you are online.
-- **Teams**: company workspaces with roles and trip approvals.
-- **Two languages**: English and Bahasa Melayu.
+- **Teams**: company workspaces with roles, custom permissions, and trip approvals.
 
 ## Architecture
 
