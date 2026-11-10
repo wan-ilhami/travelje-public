@@ -18,7 +18,7 @@ Travelje is a trip planner for independent travellers. Tell it your total budget
 - **Collaboration & Group Travel**: real-time presence, comments on activities, shared packing item allocation, deposit tracking, and live location sharing on the map.
 - **Smart Planning**: Ramadan schedule awareness, travel modes (standard, family, accessible, backpacker), weather-based day swapping, jet lag advisor, where-to-stay cluster finder, layover planner, and carbon estimates.
 - **Calendar & Notifications**: live webcal calendar subscription feeds, morning briefings, and leave-now mobile push alerts.
-- **Deals & Alerts**: currency rate threshold alerts (MYR vs foreign currencies), travel fair notifications, monthly deal emails, and daily social deal bots (Telegram & X).
+- **Deals & Alerts**: currency rate threshold alerts (MYR vs foreign currencies), travel fair notifications, and monthly deal emails.
 - **Tools on the Trip**: offline interactive maps, voice journal notes, camera menu OCR translation with non-halal warnings, barcode ingredient halal scanner, taxi fare benchmarks, and group settle-up with DuitNow QR.
 - **Road Trips**: Malaysia and Thailand driving routes, tolls, fuel cost, R&R rest stops, and festive balik kampung planner.
 - **Security & Modern Auth**: Passkey (WebAuthn / biometric) and email magic link sign-in, with two-factor authentication (TOTP).
