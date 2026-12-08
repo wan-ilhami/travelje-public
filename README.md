@@ -27,6 +27,12 @@ Travelje is a trip planner for independent travellers. Tell it your total budget
 - **Budget and expenses**: planned vs spent, multi-currency, split costs between travellers.
 - **Works on a phone, offline**: trips are kept on the device and sync to your account when you are online.
 - **Teams**: company workspaces with roles, custom permissions, and trip approvals.
+- **Group trips**: polls, deposits, who brings what, comments, live presence and trip version history.
+- **Community**: publish a trip as a blueprint, rate others, creator pages, destination and visa guides, long-weekend planner and an embeddable trip card.
+- **Prices and alerts**: price-drop and currency alerts by email and push, weekly price-drop digest on demand, a read-only public API for fares and blueprints.
+- **Privacy**: attached documents and receipts stay on the device, optionally encrypted with a passphrase; export all data or delete the account from Account settings.
+- **Languages**: English and Bahasa Melayu.
+- **Travel passport and dashboard**: visited map, year in travel and trip recap.
 
 ## Architecture
 
