@@ -31,7 +31,7 @@ Travelje is a trip planner for independent travellers. Tell it your total budget
 - **Community**: publish a trip as a blueprint, rate others, creator pages, destination and visa guides, long-weekend planner and an embeddable trip card.
 - **Prices and alerts**: price-drop and currency alerts by email and push, weekly price-drop digest on demand, a read-only public API for fares and blueprints.
 - **Privacy**: attached documents and receipts stay on the device, optionally encrypted with a passphrase; export all data or delete the account from Account settings.
-- **Languages**: English and Bahasa Melayu.
+- **Language**: English.
 - **Travel passport and dashboard**: visited map, year in travel and trip recap.
 
 ## Architecture
